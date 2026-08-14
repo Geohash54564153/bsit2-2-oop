@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class ATM {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
+        Scanner input =new Scanner(System.in);
 
         // One account to use with the ATM (name and starting balance).
         Account account = new Account("Juan Dela Cruz", 1000.0);
