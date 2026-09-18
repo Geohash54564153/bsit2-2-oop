@@ -1,0 +1,116 @@
+.root-pane {
+    -fx-background-color: #f1f5f9;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- text styles ---------- */
+
+.eyebrow-label {
+    -fx-text-fill: #2563eb;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.eyebrow-label-dark {
+    -fx-text-fill: #60a5fa;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.title-label {
+    -fx-text-fill: #172554;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.field-label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- inputs ---------- */
+
+.text-field, .password-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 11;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #2563eb;
+    -fx-border-width: 2;
+}
+
+/* ---------- buttons ---------- */
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 0 12 0;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #1e40af;
+}
+
+/* ---------- login message ---------- */
+
+.message-label {
+    -fx-text-fill: #dc2626;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- profile header ---------- */
+
+.profile-header {
+    -fx-background-color: #172554;
+}
+
+.profile-name {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.initials-circle {
+    -fx-background-color: #60a5fa;
+    -fx-text-fill: #172554;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-min-width: 70;
+    -fx-min-height: 70;
+    -fx-max-width: 70;
+    -fx-max-height: 70;
+    -fx-background-radius: 35;
+}
+
+/* ---------- profile details grid ---------- */
+
+.details-grid {
+    -fx-background-color: #ffffff;
+}
+
+.detail-key {
+    -fx-text-fill: #334155;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.detail-value {
+    -fx-text-fill: #475569;
+    -fx-font-size: 13px;
+}
